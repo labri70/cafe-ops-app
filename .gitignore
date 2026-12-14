@@ -1,0 +1,31 @@
+# 민감 원본 (급여·근무·계약 자료) — 저장소에 올리지 않음
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.docx
+*.doc
+src/핸즈커피-노무관련 개발_260819/
+
+# 임시 작업물
+tmp/
+
+# 환경변수·인증정보
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+
+# Node / Nuxt
+node_modules/
+.nuxt/
+.output/
+.data/
+dist/
+.firebase/
+*.log
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
